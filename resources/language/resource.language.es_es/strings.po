@@ -20,23 +20,23 @@ msgstr ""
 "Project-Id-Version: XBMC Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2024-08-11 18:26+0000\n"
-"Last-Translator: José Antonio Alvarado <jalvarado0.eses@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 11:25+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-scripts/script-xbmcbackup/es_es/>\n"
 "Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Backup and restore your Kodi database and configuration files in the event of a crash or file corruption."
-msgstr "Realice una copia de seguridad y restaure su base de datos y archivos de configuración de Kodi en caso de error o corrupción de archivos."
+msgstr "Permite realizar una copia de seguridad y restaurar la base de datos y los archivos de configuración de Kodi en caso de error o corrupción de archivos."
 
 msgctxt "Addon Description"
 msgid "Ever hosed your Kodi configuration and wished you'd had a backup? Now you can with one easy click. You can export your database, playlist, thumbnails, addons and other configuration details to any source writeable by Kodi or directly to Dropbox cloud storage. Backups can be run on demand or via a scheduler. "
-msgstr "¿Alguna vez arruinaste tu configuración de Kodi y deseaste tener una copia de seguridad? Ahora puedes hacerlo con un solo clic. Puedes exportar tu base de datos, lista de reproducción, miniaturas, complementos y otros detalles de configuración a cualquier fuente que Kodi pueda escribir o directamente al almacenamiento en la nube de Dropbox. Las copias de seguridad se pueden ejecutar bajo demanda o mediante un programación. "
+msgstr "¿Alguna vez se ha estropeado la configuración de Kodi y se ha echado en falta una copia de seguridad? Ahora es posible con un solo clic. Permite exportar la base de datos, listas de reproducción, miniaturas, Addons y otros detalles de configuración a cualquier fuente en la que Kodi pueda escribir o directamente al almacenamiento en la nube de Dropbox. Las copias de seguridad se pueden ejecutar bajo demanda o mediante una programación. "
 
 msgctxt "#30010"
 msgid "Backup"
@@ -48,7 +48,7 @@ msgstr "General"
 
 msgctxt "#30012"
 msgid "File Selection"
-msgstr "Selección de archivo"
+msgstr "Selección de Archivo"
 
 msgctxt "#30013"
 msgid "Scheduling"
@@ -72,23 +72,23 @@ msgstr "Restaurar"
 
 msgctxt "#30018"
 msgid "Browse Path"
-msgstr "Examinar ruta"
+msgstr "Examinar Ruta"
 
 msgctxt "#30019"
 msgid "Type Path"
-msgstr "Escribir ruta"
+msgstr "Escribir Ruta"
 
 msgctxt "#30020"
 msgid "Browse Remote Path"
-msgstr "Examinar ruta remota"
+msgstr "Examinar Ruta Remota"
 
 msgctxt "#30021"
 msgid "Backup Folder Name"
-msgstr "Nombre de carpeta de respaldo"
+msgstr "Nombre de Carpeta de Respaldo"
 
 msgctxt "#30022"
 msgid "Progress Display"
-msgstr "Pantalla de progreso"
+msgstr "Pantalla de Progreso"
 
 msgctxt "#30023"
 msgid "Mode"
@@ -96,11 +96,11 @@ msgstr "Modo"
 
 msgctxt "#30024"
 msgid "Type Remote Path"
-msgstr "Tipo de ruta remota"
+msgstr "Tipo de Ruta Remota"
 
 msgctxt "#30025"
 msgid "Remote Path Type"
-msgstr "Tipo de ruta remota"
+msgstr "Tipo de Ruta Remota"
 
 msgctxt "#30026"
 msgid "Backups to keep (0 for all)"
@@ -116,15 +116,15 @@ msgstr "Clave Dropbox"
 
 msgctxt "#30029"
 msgid "Dropbox Secret"
-msgstr "Clave secreta Dropbox"
+msgstr "Clave Secreta Dropbox"
 
 msgctxt "#30030"
 msgid "User Addons"
-msgstr "Addons de usuario"
+msgstr "Addons de Usuario"
 
 msgctxt "#30031"
 msgid "Addon Data"
-msgstr "Datos de complemento"
+msgstr "Datos de Addon"
 
 msgctxt "#30032"
 msgid "Database"
@@ -140,7 +140,7 @@ msgstr "Miniaturas/Fanart"
 
 msgctxt "#30035"
 msgid "Config Files"
-msgstr "Archivos de configuración"
+msgstr "Archivos de Configuración"
 
 msgctxt "#30036"
 msgid "Disclaimer"
@@ -152,7 +152,7 @@ msgstr "Cancelando este menú se cerrará y se guardarán los cambios"
 
 msgctxt "#30038"
 msgid "Advanced Settings Detected"
-msgstr "Opciones avanzadas detectadas"
+msgstr "Opciones Avanzadas Detectadas"
 
 msgctxt "#30039"
 msgid "The advancedsettings file should be restored first"
@@ -160,23 +160,23 @@ msgstr "Primero se debe restaurar el archivo advancedsettings"
 
 msgctxt "#30040"
 msgid "Select Yes to restore this file and restart Kodi"
-msgstr "Selecciona SÍ para restaurar este archivo y reiniciar Kodi"
+msgstr "Seleccionar SÍ para restaurar este archivo y reiniciar Kodi"
 
 msgctxt "#30041"
 msgid "Select No to continue"
-msgstr "Selecciona NO para continuar"
+msgstr "Seleccionar NO para continuar"
 
 msgctxt "#30042"
 msgid "Resume Restore"
-msgstr "Reanudar restauración"
+msgstr "Reanudar Restauración"
 
 msgctxt "#30043"
 msgid "The Backup addon has detected an unfinished restore"
-msgstr "XBMCBackup ha detectado una restauración sin terminar"
+msgstr "El Addon de copia de seguridad ha detectado una restauración sin terminar"
 
 msgctxt "#30044"
 msgid "Would you like to continue?"
-msgstr "¿Desea continuar?"
+msgstr "¿Continuar?"
 
 msgctxt "#30045"
 msgid "Error: Remote or zip file path doesn't exist"
@@ -188,11 +188,11 @@ msgstr "Iniciando"
 
 msgctxt "#30047"
 msgid "Local Dir"
-msgstr "Directorio local"
+msgstr "Directorio Local"
 
 msgctxt "#30048"
 msgid "Remote Dir"
-msgstr "Directorio remoto"
+msgstr "Directorio Remoto"
 
 msgctxt "#30049"
 msgid "Gathering file list"
@@ -204,7 +204,7 @@ msgstr "La ruta remota ya existe - ¡Puede que contenga archivos antiguos!"
 
 msgctxt "#30051"
 msgid "Creating Files List"
-msgstr "Creando lista de archivos"
+msgstr "Creando Lista de Archivos"
 
 msgctxt "#30052"
 msgid "Writing file"
@@ -220,15 +220,15 @@ msgstr "Borrando copia de seguridad"
 
 msgctxt "#30056"
 msgid "Scan or click this URL to authorize, click OK AFTER completion"
-msgstr "Escanee o haga clic en esta URL para autorizar, haga clic en ACEPTAR DESPUÉS de completar"
+msgstr "Escanear o hacer clic en esta URL para autorizar, hacer clic en ACEPTAR DESPUÉS de completar"
 
 msgctxt "#30057"
 msgid "Click OK AFTER completion"
-msgstr "Haga clic en ACEPTAR DESPUÉS de completar"
+msgstr "Hacer clic en ACEPTAR DESPUÉS de completar"
 
 msgctxt "#30058"
 msgid "Developer Code Needed"
-msgstr "Se necesita código de desarrollador"
+msgstr "Se Necesita Código de Desarrollador"
 
 msgctxt "#30059"
 msgid "Visit https://www.dropbox.com/developers"
@@ -236,7 +236,7 @@ msgstr "Visita https://www.dropbox.com/developers"
 
 msgctxt "#30060"
 msgid "Enable Scheduler"
-msgstr "Activar planificador"
+msgstr "Activar Planificador"
 
 msgctxt "#30061"
 msgid "Schedule"
@@ -284,23 +284,23 @@ msgstr "Sábado"
 
 msgctxt "#30072"
 msgid "Every Day"
-msgstr "Todos los días"
+msgstr "Todos los Días"
 
 msgctxt "#30073"
 msgid "Every Week"
-msgstr "Todas las semanas"
+msgstr "Todas las Semanas"
 
 msgctxt "#30074"
 msgid "First Day of Month"
-msgstr "Primer día de la semana"
+msgstr "Primer Día de la Semana"
 
 msgctxt "#30075"
 msgid "Custom Schedule"
-msgstr "Planificador personalizado"
+msgstr "Planificador Personalizado"
 
 msgctxt "#30076"
 msgid "Shutdown After Backup"
-msgstr "Apagar después de hacer copia de seguridad"
+msgstr "Apagar Después de Hacer Copia de Seguridad"
 
 msgctxt "#30077"
 msgid "Restart Kodi"
@@ -308,11 +308,11 @@ msgstr "Reiniciar Kodi"
 
 msgctxt "#30078"
 msgid "A restart is recommended, select Yes to close Kodi"
-msgstr "Se recomienda reiniciar, seleccione Sí para cerrar Kodi"
+msgstr "Se recomienda reiniciar, seleccionar Sí para cerrar Kodi"
 
 msgctxt "#30079"
 msgid "Just Today"
-msgstr "Hoy mismo"
+msgstr "Hoy Mismo"
 
 msgctxt "#30080"
 msgid "Profiles"
@@ -324,11 +324,11 @@ msgstr "Planificador se ejecutará de nuevo en"
 
 msgctxt "#30082"
 msgid "Progress Bar"
-msgstr "Barra de progreso"
+msgstr "Barra de Progreso"
 
 msgctxt "#30083"
 msgid "Background Progress Bar"
-msgstr "Fondo de la barra de progreso"
+msgstr "Fondo de la Barra de Progreso"
 
 msgctxt "#30084"
 msgid "None (Silent)"
@@ -336,7 +336,7 @@ msgstr "Ninguno (Silencio)"
 
 msgctxt "#30085"
 msgid "Version Warning"
-msgstr "Advertencia de versión"
+msgstr "Advertencia de Versión"
 
 msgctxt "#30086"
 msgid "This version of Kodi is different than the one used to create the archive"
@@ -344,15 +344,15 @@ msgstr "Esta versión de Kodi es diferente a la utilizada para crear el archivo"
 
 msgctxt "#30087"
 msgid "Compress Archives"
-msgstr "Comprimir archivos"
+msgstr "Comprimir Archivos"
 
 msgctxt "#30088"
 msgid "Copying Zip Archive"
-msgstr "Copiando archivo zip"
+msgstr "Copiando Archivo Zip"
 
 msgctxt "#30089"
 msgid "Write Error Detected"
-msgstr "Detectado error al escribir"
+msgstr "Detectado Error al Escribir"
 
 msgctxt "#30090"
 msgid "The destination may not be writeable"
@@ -368,7 +368,7 @@ msgstr "No se copiaron todos los archivos"
 
 msgctxt "#30093"
 msgid "Delete Authorization Info"
-msgstr "Eliminar información de autorización"
+msgstr "Eliminar Información de Autorización"
 
 msgctxt "#30094"
 msgid "This will delete any OAuth token files"
@@ -376,7 +376,7 @@ msgstr "Esto eliminará todos los archivos de token OAuth"
 
 msgctxt "#30095"
 msgid "Do you want to do this?"
-msgstr "¿Quieres hacer esto?"
+msgstr "¿Hacer esto?"
 
 msgctxt "#30096"
 msgid "Old Zip Archive could not be deleted"
@@ -396,7 +396,7 @@ msgstr "Abrir Ajustes"
 
 msgctxt "#30100"
 msgid "Extracting Archive"
-msgstr "Extrayendo archivo"
+msgstr "Extrayendo Archivo"
 
 msgctxt "#30101"
 msgid "Error extracting the zip archive"
@@ -408,11 +408,11 @@ msgstr "Hacer clic en OK para introducir el código"
 
 msgctxt "#30103"
 msgid "Validation Code"
-msgstr "Código de validación"
+msgstr "Código de Validación"
 
 msgctxt "#30104"
 msgid "Authorize Now"
-msgstr "Autorizar ahora"
+msgstr "Autorizar Ahora"
 
 msgctxt "#30105"
 msgid "Authorize this remote service in the settings first"
@@ -436,7 +436,7 @@ msgstr "Ejecutar al inicio si se omite"
 
 msgctxt "#30110"
 msgid "Set Name"
-msgstr "Establecer nombre"
+msgstr "Establecer Nombre"
 
 msgctxt "#30111"
 msgid "Root folder selection"
@@ -444,11 +444,11 @@ msgstr "Selección de carpeta raíz"
 
 msgctxt "#30112"
 msgid "Browse Folder"
-msgstr "Examinar carpeta"
+msgstr "Examinar Carpeta"
 
 msgctxt "#30113"
 msgid "Enter Own"
-msgstr "Introducir propio"
+msgstr "Introducir Propio"
 
 msgctxt "#30114"
 msgid "starts in Kodi home"
@@ -460,11 +460,11 @@ msgstr "introducir ruta para iniciar ahí"
 
 msgctxt "#30116"
 msgid "Enter root path"
-msgstr "Introduzca ruta raíz"
+msgstr "Introducir ruta raíz"
 
 msgctxt "#30117"
 msgid "Path Error"
-msgstr "Error de ruta"
+msgstr "Error de Ruta"
 
 msgctxt "#30118"
 msgid "Path does not exist"
@@ -472,15 +472,15 @@ msgstr "La ruta no existe"
 
 msgctxt "#30119"
 msgid "Select root"
-msgstr "Seleccione la raíz"
+msgstr "Seleccionar la raíz"
 
 msgctxt "#30120"
 msgid "Add Exclude Folder"
-msgstr "Añadir carpeta de exclusión"
+msgstr "Añadir Carpeta de Exclusión"
 
 msgctxt "#30121"
 msgid "Root Folder"
-msgstr "Carpeta raíz"
+msgstr "Carpeta Raíz"
 
 msgctxt "#30122"
 msgid "Edit"
@@ -492,23 +492,23 @@ msgstr "Eliminar"
 
 msgctxt "#30124"
 msgid "Choose Action"
-msgstr "Elegir acción"
+msgstr "Elegir Acción"
 
 msgctxt "#30125"
 msgid "Advanced Editor"
-msgstr "Editor avanzado"
+msgstr "Editor Avanzado"
 
 msgctxt "#30126"
 msgid "Add Set"
-msgstr "Añadir conjunto"
+msgstr "Añadir Conjunto"
 
 msgctxt "#30127"
 msgid "Delete Set"
-msgstr "Eliminar conjunto"
+msgstr "Eliminar Conjunto"
 
 msgctxt "#30128"
 msgid "Are you sure you want to delete?"
-msgstr "¿Está seguro de que quiere eliminarlo?"
+msgstr "¿Seguro que se quiere eliminar?"
 
 msgctxt "#30129"
 msgid "Exclude"
@@ -520,15 +520,15 @@ msgstr "La carpeta raíz no se puede cambiar"
 
 msgctxt "#30131"
 msgid "Choose Sets to Restore"
-msgstr "Elegir conjuntos para restaurar"
+msgstr "Elegir Conjuntos para Restaurar"
 
 msgctxt "#30132"
 msgid "Version 1.5.0 requires you to setup your file selections again - this is a breaking change"
-msgstr "La versión 1.5.0 requiere que configures tus selecciones de archivos de nuevo: este es un cambio importante"
+msgstr "La versión 1.5.0 requiere configurar de nuevo las selecciones de archivos: este es un cambio importante"
 
 msgctxt "#30133"
 msgid "Game Saves"
-msgstr "Partidas guardadas"
+msgstr "Partidas Guardadas"
 
 msgctxt "#30134"
 msgid "Include"
@@ -536,7 +536,7 @@ msgstr "Incluir"
 
 msgctxt "#30135"
 msgid "Add Include Folder"
-msgstr "Añadir carpeta de inclusión"
+msgstr "Añadir Carpeta de Inclusión"
 
 msgctxt "#30136"
 msgid "Path must be within root folder"
@@ -552,7 +552,7 @@ msgstr "El nombre del conjunto ya existe"
 
 msgctxt "#30139"
 msgid "Copy Simple Config"
-msgstr "Copiar configuración simple"
+msgstr "Copiar Configuración Simple"
 
 msgctxt "#30140"
 msgid "This will copy the default Simple file selection to the Advanced Editor"
@@ -564,7 +564,7 @@ msgstr "Esto borrará cualquier ajuste actual del editor avanzado"
 
 msgctxt "#30142"
 msgid "Enable Verbose Logging"
-msgstr "Activar registro detallado"
+msgstr "Activar Registro Detallado"
 
 msgctxt "#30143"
 msgid "Exclude a specific folder from this backup set"
@@ -580,11 +580,11 @@ msgstr "Tipo"
 
 msgctxt "#30146"
 msgid "Include Sub Folders"
-msgstr "Incluir subcarpetas"
+msgstr "Incluir Subcarpetas"
 
 msgctxt "#30147"
 msgid "Toggle Sub Folders"
-msgstr "Cambiar subcarpetas"
+msgstr "Cambiar Subcarpetas"
 
 msgctxt "#30148"
 msgid "Ask before restoring Kodi UI settings"
@@ -592,7 +592,7 @@ msgstr "Preguntar antes de restaurar los ajustes de la interfaz de usuario de Ko
 
 msgctxt "#30149"
 msgid "Restore Kodi UI Settings"
-msgstr "Restaurar ajustes de la interfaz de usuario de Kodi"
+msgstr "Restaurar Ajustes de la Interfaz de Usuario de Kodi"
 
 msgctxt "#30150"
 msgid "Restore saved Kodi system settings from backup?"
@@ -600,11 +600,11 @@ msgstr "¿Restaurar los ajustes del sistema desde la copia de seguridad?"
 
 msgctxt "#30151"
 msgid "Enable Verbose Logging"
-msgstr "Activar registro detallado"
+msgstr "Activar Registro Detallado"
 
 msgctxt "#30152"
 msgid "Set Zip File Location"
-msgstr "Establecer ubicación de archivo zip"
+msgstr "Establecer Ubicación de Archivo Zip"
 
 msgctxt "#30153"
 msgid "Full path to where the zip file will be staged during backup or restore - must be local to this device"
@@ -612,7 +612,7 @@ msgstr "Ruta completa a donde se almacenará el archivo zip durante la copia de 
 
 msgctxt "#30154"
 msgid "Always prompt if Kodi settings should be restored - no by default"
-msgstr "Siempre pregunta si se deben restaurar las ajustes de Kodi: no de manera predeterminada"
+msgstr "Siempre pregunta si se deben restaurar las ajustes de Kodi: no por defecto"
 
 msgctxt "#30155"
 msgid "Adds additional information to the log file"
@@ -624,7 +624,7 @@ msgstr "Primero debe guardar la clave/secreta y luego regresar a los ajustes par
 
 msgctxt "#30157"
 msgid "Simple uses pre-defined folder locations, use Advanced Editor to define custom paths"
-msgstr "Simple utiliza ubicaciones de carpetas predefinidas, utilice el Editor avanzado para definir rutas personalizadas"
+msgstr "Simple utiliza ubicaciones de carpetas predefinidas, usar el Editor Avanzado para definir rutas personalizadas"
 
 msgctxt "#30158"
 msgid "Run backup on daily, weekly, monthly, or custom schedule"
@@ -636,7 +636,7 @@ msgstr "Copia de seguridad iniciada en modo desconocido"
 
 msgctxt "#30160"
 msgid "Backup Filename Suffix"
-msgstr "Sufijo archivo de copia de seguridad"
+msgstr "Sufijo Archivo de Copia de Seguridad"
 
 msgctxt "#30161"
 msgid "Amend a string to the end of each backup folder or ZIP file"
@@ -650,9 +650,25 @@ msgctxt "#30163"
 msgid "Current folder"
 msgstr "Carpeta actual"
 
-#~ msgctxt "#30078"
-#~ msgid "You should restart Kodi to continue"
-#~ msgstr "Debería reiniciar Kodi para continuar"
+msgctxt "#30078"
+msgid "You should restart Kodi to continue"
+msgstr "Debería reiniciar Kodi para continuar"
+
+msgctxt "#30045"
+msgid "Error: Remote path doesn't exist"
+msgstr "Error: La ruta Remota no existe"
+
+msgctxt "#30056"
+msgid "Check log for Dropbox authorize URL"
+msgstr "Autoriza la URL en Dropbox"
+
+msgctxt "#30057"
+msgid "Click OK when authorized"
+msgstr "Pulsar OK cuando se haya autorizado"
+
+msgctxt "#30058"
+msgid "Dropbox Developer Code Needed"
+msgstr "Código de Desarrollador Dropbox Necesario"
 
 #~ msgctxt "#30036"
 #~ msgid "Custom Directory 1"
@@ -661,19 +677,3 @@ msgstr "Carpeta actual"
 #~ msgctxt "#30037"
 #~ msgid "Custom Directory 2"
 #~ msgstr "Directorio Personalizado 2"
-
-#~ msgctxt "#30045"
-#~ msgid "Error: Remote path doesn't exist"
-#~ msgstr "Error: La ruta Remota no existe"
-
-#~ msgctxt "#30056"
-#~ msgid "Check log for Dropbox authorize URL"
-#~ msgstr "Autoriza la URL en Dropbox"
-
-#~ msgctxt "#30057"
-#~ msgid "Click OK when authorized"
-#~ msgstr "Presiona OK cuando se haya autorizado"
-
-#~ msgctxt "#30058"
-#~ msgid "Dropbox Developer Code Needed"
-#~ msgstr "Código de Desarrollador Dropbox necesario"

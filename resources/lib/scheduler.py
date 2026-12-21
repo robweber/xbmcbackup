@@ -81,14 +81,14 @@ class BackupScheduler:
                     progress_mode = utils.getSettingInt('progress_mode')
                     self.doScheduledBackup(progress_mode)
 
+                    # find the next run time right after the backup (not later, a shutdown cuts the loop short), otherwise the stale next_run starts another backup
+                    self.findNextRun(time.time())
+
                     # check if we should shut the computer down
                     if(utils.getSettingBool("cron_shutdown")):
                         # wait 10 seconds to make sure all backup processes and files are completed
                         time.sleep(10)
                         xbmc.executebuiltin('ShutDown()')
-                    else:
-                        # find the next run time like normal
-                        self.findNextRun(now)
 
             xbmc.sleep(500)
 

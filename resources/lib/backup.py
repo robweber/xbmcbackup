@@ -152,8 +152,14 @@ class XbmcBackup:
                     # get file listing and append
                     allFiles.append(self._addBackupDir(aKey, aSet['root'], aSet['dirs']))
 
-            # create a validation file for backup rotation
-            writeCheck = self._createValidationFile(allFiles)
+            compress = utils.getSettingBool("compress_backups")
+
+            # make sure we can write to the destination before copying anything
+            if(compress):
+                # the validation file has to be inside the zip archive, add it up front
+                writeCheck = self._createValidationFile(allFiles) and self._copyNoMedia()
+            else:
+                writeCheck = self._checkWritable() and self._copyNoMedia()
 
             if(not writeCheck):
                 # we may not be able to write to this destination for some reason
@@ -162,7 +168,14 @@ class XbmcBackup:
                 if(not shouldContinue):
                     return
 
+            # a re-used folder must not keep the validation file of an earlier run
+            if(not compress and not self._removeValidationFile()):
+                utils.showNotification(utils.getString(30092))
+                self._closeVFS()
+                return
+
             orig_base_path = self.remote_vfs.root_path
+            allCopied = True
 
             # backup all the files
             self.transferLeft = self.transferSize
@@ -172,6 +185,7 @@ class XbmcBackup:
                 filesCopied = self._copyFiles(fileGroup['files'], self.xbmc_vfs, self.remote_vfs)
 
                 if(not filesCopied):
+                    allCopied = False
                     utils.showNotification(utils.getString(30092))
                     utils.log(utils.getString(30092))
 
@@ -179,7 +193,7 @@ class XbmcBackup:
             self.xbmc_vfs.set_root("special://home/")
             self.remote_vfs.set_root(orig_base_path)
 
-            if(utils.getSettingBool("compress_backups")):
+            if(compress):
                 fileManager = FileManager(self.xbmc_vfs)
 
                 # send the zip file to the real remote vfs
@@ -204,8 +218,21 @@ class XbmcBackup:
                 # delete the temp zip file
                 self.xbmc_vfs.rmfile(zip_name)
 
+            # for folder backups the validation file marks a complete backup, so it is written last
+            if(not compress):
+                # _copyFiles() still returns True when cancelled, check that separately
+                allCopied = allCopied and not self.progressBar.checkCancel()
+
+                if(allCopied and not self._createValidationFile(allFiles)):
+                    allCopied = False
+                    utils.showNotification(utils.getString(30092))
+                    self._removeValidationFile()
+
             # remove old backups
-            self._rotateBackups()
+            if(compress or allCopied):
+                self._rotateBackups()
+            else:
+                utils.log("Backup incomplete, no validation file, skipping rotation")
 
             # close any files
             self._closeVFS()
@@ -529,15 +556,45 @@ class XbmcBackup:
         # remove the validation file
         xbmcvfs.delete(xbmcvfs.translatePath(utils.data_dir() + "xbmcbackup.val"))
 
-        if(success):
-            # android requires a .nomedia file to not index the directory as media
-            if(not xbmcvfs.exists(xbmcvfs.translatePath(utils.data_dir() + ".nomedia"))):
-                nmFile = xbmcvfs.File(xbmcvfs.translatePath(utils.data_dir() + ".nomedia"), 'w')
-                nmFile.close()
+        return success
 
-            success = self._copyFile(self.xbmc_vfs, self.remote_vfs, xbmcvfs.translatePath(utils.data_dir() + ".nomedia"), self.remote_vfs.root_path + ".nomedia")
+    def _copyNoMedia(self):
+        # android requires a .nomedia file to not index the directory as media
+        if(not xbmcvfs.exists(xbmcvfs.translatePath(utils.data_dir() + ".nomedia"))):
+            nmFile = xbmcvfs.File(xbmcvfs.translatePath(utils.data_dir() + ".nomedia"), 'w')
+            nmFile.close()
+
+        return self._copyFile(self.xbmc_vfs, self.remote_vfs, xbmcvfs.translatePath(utils.data_dir() + ".nomedia"), self.remote_vfs.root_path + ".nomedia")
+
+    def _checkWritable(self):
+        # write a temporary file to the destination and remove it again
+        localFile = xbmcvfs.translatePath(utils.data_dir() + ".writetest")
+        remoteFile = self.remote_vfs.root_path + ".writetest"
+        xbmcvfs.File(localFile, 'w').close()
+
+        success = self._copyFile(self.xbmc_vfs, self.remote_vfs, localFile, remoteFile)
+        xbmcvfs.delete(localFile)
+
+        try:
+            self.remote_vfs.rmfile(remoteFile)
+        except Exception as anError:
+            # a leftover test file is harmless, don't stop the backup because of it
+            utils.log(str(anError))
 
         return success
+
+    def _removeValidationFile(self):
+        # returns False if a validation file is still present on the remote
+        valFile = self.remote_vfs.root_path + "xbmcbackup.val"
+
+        try:
+            if(self.remote_vfs.exists(valFile)):
+                self.remote_vfs.rmfile(valFile)
+
+            return not self.remote_vfs.exists(valFile)
+        except Exception as anError:
+            utils.log(str(anError))
+            return False
 
     def _checkValidationFile(self, path):
         result = None
